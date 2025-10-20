@@ -1,0 +1,47 @@
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FF0000;
+    padding: 30px;
+}
+/* Heading styles */
+#nigger {
+    color: #81d100;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #3498db;
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+/* Paragraph styling */
+p {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* List styling */
+ul {
+    margin: 20px 0;
+    padding-left: 40px;
+}
+
+li {
+    color: #000000;
+    margin: 10px 0;
+    font-size: 16px;
+}
+/* Image styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
